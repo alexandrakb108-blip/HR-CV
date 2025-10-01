@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Карьерный консалтинг — Услуга "Все включено"</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f9fc;
+      color: #222;
+      line-height: 1.6;
+    }
+    header,
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #facc15;
+      color: #1e3a8a;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #1e3a8a;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    .process ol {
+      padding-left: 20px;
+    }
+    .price-box {
+      background: #fff8dc;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+      margin-top: 20px;
+    }
+    .faq summary {
+      cursor: pointer;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #1e3a8a;
+      color: white;
+    }
+    .countdown {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Ваш карьерный рывок начинается здесь</h1>
+    <p>Персональный карьерный агент для тех, кто хочет получать офферы — а не отказы</p>
+    <a href="https://t.me/+79261042770" class="btn">Написать в Telegram</a>
+  </header>
+
+  <!-- Проблема -->
+  <section>
+    <h2>Знакомо?</h2>
+    <ul>
+      <li>Вы часами переписываете резюме под каждую вакансию</li>
+      <li>Рассылаете десятки откликов — и в ответ тишина</li>
+      <li>Получаете только шаблонные отказы</li>
+      <li>Тратите вечера на поиск работы, но безрезультатно</li>
+      <li>Чувствуете: «всё равно никуда не возьмут»</li>
+    </ul>
+  </section>
+
+  <!-- Решение -->
+  <section>
+    <h2>Пора поменять правила игры</h2>
+    <p>Позвольте профессиональному HR взять на себя рутину и превратить ваше резюме в мощный инструмент продаж. Я не просто пишу тексты — я становлюсь вашим персональным карьерным агентом.</p>
+  </section>
+
+  <!-- Как это работает -->
+  <section class="process">
+    <h2>Как работает услуга «Все включено»</h2>
+    <ol>
+      <li><strong>Аудио-интервью (30 минут):</strong> просто расскажите о себе — остальное я возьму на себя.</li>
+      <li><strong>Создание продающего резюме:</strong> максимум конкретики, минимум воды, акцент на результаты.</li>
+      <li><strong>Индивидуальные сопроводительные письма:</strong> персонализированные тексты под конкретные вакансии.</li>
+      <li><strong>Типовое СП:</strong> для быстрого отклика в один клик.</li>
+      <li><strong>Отклики за вас:</strong> я подаю 10–20 заявок на hh.ru и присылаю вам отчет.</li>
+    </ol>
+  </section>
+
+  <!-- Почему я -->
+  <section>
+    <h2>Почему это работает</h2>
+    <ul>
+      <li>10+ лет опыта в HR и карьерном консалтинге</li>
+      <li>Знаю, как мыслят рекрутеры и как проходит первичный отсев</li>
+      <li>Вы экономите 10–20 часов и получаете готовый результат</li>
+      <li>Максимум действий — за 48 часов</li>
+      <li>Вы не тратите силы — вы получаете офферы</li>
+    </ul>
+  </section>
+
+  <!-- Стоимость -->
+  <section>
+    <h2>Стоимость</h2>
+    <div class="price-box">
+      <p><strong>Пакет «Все включено» — 10 800 ₽</strong></p>
+<ul>
+        <li>Аудио-интервью</li>
+        <li>Резюме + 2 СП + типовой шаблон</li>
+        <li>10–20 откликов за вас</li>
+        <li>Отчет и рекомендации</li>
+      </ul>
+      <p><em>Бонус:</em> Анализ профиля на hh.ru или помощь в создании нового</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Частые вопросы</h2>
+    <details>
+      <summary>Это конфиденциально?</summary>
+      <p>Да. Вся информация строго между нами. Ваши данные не передаются третьим лицам.</p>
+    </details>
+    <details>
+      <summary>А если мне не понравится результат?</summary>
+      <p>Вы получите доработку. Моя цель — дать вам инструмент, который действительно работает.</p>
+    </details>
+    <details>
+      <summary>Сколько времени это займет?</summary>
+      <p>Полный пакет будет готов через 48 часов после интервью.</p>
+    </details>
+  </section>
+
+  <!-- Финальный CTA -->
+  <footer>
+    <h2>Готовы перестать ждать — и начать получать предложения?</h2>
+    <p>Напишите «Карьера» в Telegram/WhatsApp по номеру +7 926 104-27-70, и уже через 2 дня резюме начнёт работать на вас.</p>
+    <a href="https://t.me/+79261042770" class="btn">Написать сейчас</a>
+    <div class="countdown">⏳ Бонус действует ещё: <span id="timer">23:59:59</span></div>
+  </footer>
+
+  <script>
+    // Таймер обратного отсчета (24 часа с момента загрузки страницы)
+    let time = 86399; // 24ч в секундах
+    const timerEl = document.getElementById("timer");
+
+    function updateTimer() {
+      const hrs = String(Math.floor(time / 3600)).padStart(2, "0");
+      const mins = String(Math.floor((time % 3600) / 60)).padStart(2, "0");
+      const secs = String(time % 60).padStart(2, "0");
+      timerEl.textContent = ${hrs}:${mins}:${secs};
+      time--;
+      if (time >= 0) setTimeout(updateTimer, 1000);
+    }
+    updateTimer();
+  </script>
+
+</body>
+</html>
